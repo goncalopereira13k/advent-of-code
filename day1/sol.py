@@ -12,7 +12,9 @@ for i in list:
     else:
         appearances[i] += 1
 
-high3 = sorted(appearances, key = appearances.get, reverse=True)[:3]
+#high3 = sorted(appearances, key = appearances.get, reverse=True)[:3]
+
+high3 = sorted(appearances, key = appearances.get)[:3]
 result = high3[0] * high3[1] * high3[2] 
 print(result)
 
